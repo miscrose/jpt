@@ -1,3 +1,11 @@
+
+
+
+https://github.com/user-attachments/assets/4263306c-0b0d-4238-996d-343c48436b12
+
+
+
+
 # 🏥 DocQA-MS - Assistant Médical Intelligent 
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
